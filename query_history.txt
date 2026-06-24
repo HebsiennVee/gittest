@@ -1,0 +1,106 @@
+====================================================
+TIME : 2026-02-28 21:31:37
+QUESTION : What is the current status of Purchase Order number 8 and 9?
+SQL USED :
+SELECT `status` FROM `purchase_orders` WHERE `order_number` IN (8, 9);
+====================================================
+
+====================================================
+TIME : 2026-02-28 21:41:06
+QUESTION : What is the current status of Purchase Order number 8 and 9?
+SQL USED :
+SELECT F4311.PDDOCO AS Purchase_Order_Number, F4311.PDLTTR AS Last_Status_Code, F4311.PDNXTR AS Next_Status_Code, Purchase_Order_Status.Purchase_Order_Status_Description
+FROM F4311
+JOIN Purchase_Order_Status ON F4311.PDLTTR = Purchase_Order_Status.Purchase_Order_Detail_Last_Status_Code
+WHERE F4311.PDDOCO IN (8, 9);
+====================================================
+
+====================================================
+TIME : 2026-02-28 21:46:07
+QUESTION : What is the current status of Purchase Order number 8 and 9?
+SQL USED :
+SELECT `PHDOCO`, `PHDCTO`, `PHAN8`, `PHDRQJ`, `PHTRDJ`, `PHPDDJ`, `PHOPDJ`, `PHADDJ`, `PHCNDJ`, `PHPEFJ`, `PHPPDJ`, `PHPSDJ`, `PHVR01`, `PHVR02`, `PHDEL1`, `PHDEL2`, `PHRMK`, `PHDESC`, `PHINMG`, `PHASN`, `PHPRGP`, `PHPTC`, `PHEXR1`, `PHTXA1`, `PHTXCT`, `PHHOLD`, `PHATXT`, `PHINVC`, `PHNTR`, `PHCNID`, `PHFRTH`, `PHZON`, `PHANBY`, `PHANCR`, `PHMOT`, `PHCOT`, `PHRCD`, `PHFRTC`, `PHFUF1`, `PHFUF2`, `PHOTOT`, `PHPCRT`, `PHRTNR`, `PHWUMD`, `PHVUMD`, `PHPURG`, `PHLGCT`, `PHPROM`, `PHMATY`, `PHOSTS`, `PHAVCH`, `PHPRPY`, `PHCRMD`, `PHPRP5`, `PHARTG`, `PHCORD`, `PHCRRM`, `PHCRCD`, `PHCRR`, `PHLNGP`, `PHFAP`, `PHORBY`, `PHTKBY`, `PHURCD`, `PHURDT`, `PHURAT`, `PHURAB`, `PHURRF`, `PHUSER`, `PHPID`, `PHJOBN`, `PHUPMJ`, `PHTDAY`, `PHRSHT`, `PHDRQT`, `PHDOC1`, `PHDCT4`, `PHBCRC`, `PHMKFR`, `PHPOHP01`, `PHPOHP02`, `PHPOHP03`, `PHPOHP04`, `PHPOHP05`, `PHPOHP06`, `PHPOHP07`, `PHPOHP08`, `PHPOHP09`, `PHPOHP10`, `PHPOHP11`, `PHPOHP12`, `PHPOHC01`, `PHPOHC02`, `PHPOHC03`, `PHPOHC04`, `PHPOHC05`, `PHPOHC06`, `PHPOHC07`, `PHPOHC08`, `PHPOHC09`, `PHPOHC10`, `PHPOHC11`, `PHPOHC12`, `PHPOHD01`, `PHPOHD02`, `PHPOHAB01`, `PHPOHAB02`, `PHCUKID`, `PHPOHP13`, `PHPOHU01`, `PHPOHU02`, `PHRETI`, `PHCLASS01`, `PHCLASS02`, `PHCLASS03`, `PHCLASS04`, `PHCLASS05` FROM `F4301` WHERE `PHDOCO` IN (8, 9);
+====================================================
+
+====================================================
+TIME : 2026-02-28 21:49:18
+QUESTION : What is the current status of Purchase Order number 8 and 9?
+SQL USED :
+SELECT PDDOCO, PDLTTR, PDNXTR 
+FROM F4311 
+WHERE PDDOCO IN (8, 9);
+====================================================
+
+====================================================
+TIME : 2026-02-28 21:55:32
+QUESTION : What is the current status of Purchase Order number 8 and 9?
+SQL USED :
+SELECT PDDOCO, PDLTTR, PDNXTR 
+FROM F4311 
+WHERE PDDOCO IN (8, 9);
+====================================================
+
+====================================================
+TIME : 2026-02-28 21:58:41
+QUESTION : What is the current status of Purchase Order number 8 and 9?
+SQL USED :
+SELECT PDDOCO, PDLTTR, PDNXTR 
+FROM F4311 
+WHERE PDDOCO IN (8, 9);
+====================================================
+
+====================================================
+TIME : 2026-02-28 22:00:13
+QUESTION : What is the current status of Purchase Order number 8 and 9?
+SQL USED :
+SELECT `Purchase Order Status Description` FROM crpdta WHERE `Purchase Order Detail Order Type Code` = 'OP' AND `Purchase Order Detail Line Type Code` = 'S' AND `Purchase Order Detail Last Status Code` IN (8, 9);
+====================================================
+
+====================================================
+TIME : 2026-02-28 22:04:35
+QUESTION : What is the current status of Purchase Order number 8 and 9?
+SQL USED :
+SELECT PDDOCO, PDLTTR, PDNXTR 
+FROM F4311 
+WHERE PDDOCO IN (8, 9);
+====================================================
+
+====================================================
+TIME : 2026-02-28 22:08:47
+QUESTION : What is the current status of Purchase Order number 8 and 9?
+SQL USED :
+SELECT PDDOCO, PDLTTR, PDNXTR 
+FROM F4311 
+WHERE PDDOCO IN (8, 9);
+====================================================
+
+====================================================
+TIME : 2026-02-28 22:14:45
+QUESTION : What is the current status of Purchase Order number 8 and 9?
+SQL USED :
+SELECT PDDOCO, PDLTTR, PDNXTR 
+FROM F4311 
+WHERE PDDOCO IN (8, 9);
+====================================================
+
+====================================================
+TIME : 2026-02-28 22:21:22
+QUESTION : What is the current status of Purchase Order number 8 and 9?
+SQL USED :
+SELECT `Purchase Order Status Description` FROM crpdta WHERE `Purchase Order Detail Order Type Code` = 'OP' AND `Purchase Order Detail Line Type Code` = 'S' AND `Purchase Order Detail Last Status Code` IN (8, 9);
+====================================================
+
+====================================================
+TIME : 2026-02-28 22:26:06
+QUESTION : What is the current status of Purchase Order number 8 and 9?
+SQL USED :
+SELECT `PDDOCO`, `PDLTTR`, `Purchase Order Status Description` FROM `F4311` JOIN `Purchase Order Status` ON `F4311`.`PDLTTR` = `Purchase Order Status`.`Purchase Order Detail Last Status Code` WHERE `PDDOCO` IN (8, 9);
+====================================================
+
+====================================================
+TIME : 2026-02-28 22:29:24
+QUESTION : What is the current status of Purchase Order number 8 and 9?
+SQL USED :
+SELECT `PDDOCO`, `PDLTTR` FROM `F4311` WHERE `PDDOCO` IN (8, 9);
+====================================================
+

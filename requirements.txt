@@ -1,0 +1,10 @@
+pyyaml
+crewai
+pinecone
+python-dotenv
+pandas
+pymysql
+fastapi
+tiktoken
+sqlalchemy
+oracledb

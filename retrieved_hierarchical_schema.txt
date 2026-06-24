@@ -1,0 +1,121 @@
+Heading: Hierarchical Schema Data
+Index: jdeschema-index
+ID: Purchase Order Status.chunk0
+Score: 0.586097717
+Token Count: 1491
+Metadata:
+  description: Contains purchase order status codes and their descriptions for reference purposes only.
+  table: Purchase Order Status
+  text: Schema: crpdta
+Table: Purchase Order Status
+Description: Contains purchase order status codes and their descriptions for reference purposes only.
+Columns:
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 216; Purchase Order Status Description: Order Outside Purchasing, Purchaser Order Line status Is open
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 220; Purchase Order Status Description: Enter Purchase Order, Purchase Order Line Is Open
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 225; Purchase Order Status Description: Order Rejected from Approvals, Purchase Order Line is Open
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 230; Purchase Order Status Description: Approval Process #1,Purchase Order Line is Open
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 280; Purchase Order Status Description: Print Purchase Order,Purchase Order Line is Open
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 282; Purchase Order Status Description: Receive EDI P O Acknowledgment,Purchase Order Line is Open
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 300; Purchase Order Status Description: Record Supplier Acknowledgment,Purchase Order Line is Open
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 325; Purchase Order Status Description: Order Revised by Acknowledge,Purchase Order Line is Open
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 362; Purchase Order Status Description: Receive EDI PO Change Ack.,Purchase Order Line is Open
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 370; Purchase Order Status Description: Record Supplier Shipment,Purchase Order Line is Open
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 380; Purchase Order Status Description: Print Purchase Receiver,Purchase Order Line is Open
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 400; Purchase Order Status Description: Record Purchase Receipt, Purchase Order Line is Closed
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 999; Purchase Order Status Description: Cancelled Order Lines, Purchase Order Line is Closed
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 216; Purchase Order Status Description: Purchase Order Line Closed
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 220; Purchase Order Status Description: Purchase Order Line Closed
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 225; Purchase Order Status Description: Purchase Order Line Closed
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 230; Purchase Order Status Description: Purchase Order Line Closed
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 280; Purchase Order Status Description: Purchase Order Line Closed
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 282; Purchase Order Status Description: Purchase Order Line Closed
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 300; Purchase Order Status Description: Purchase Order Line Closed
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 325; Purchase Order Status Description: Purchase Order Line Closed
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 362; Purchase Order Status Description: Purchase Order Line Closed
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 370; Purchase Order Status Description: Purchase Order Line Closed
+Purchase Order Detail Order Type Code for column PDDCTO: OP; Purchase Order Detail Line Type Code for column PDLNTY: S; Purchase Order Detail Last Status Code for column PDLTTR: 380; Purchase Order Status Description: Purchase Order Line Closed
+
+
+--------------------------------------------------
+
+Heading: Hierarchical Schema Data
+Index: jdeschema-index
+ID: F4311.chunk0
+Score: 0.481700897
+Token Count: 912
+Metadata:
+  description: Purchase Order Detail
+  table: F4311
+  text: Schema: crpdta
+Table: F4311
+Description: Purchase Order Detail
+Columns:
+Column Name: PDKCOO; DD Field Description: PO Detail  Detail Company; Primary Index: 1
+Column Name: PDDOCO; DD Field Description: PO Detail Document/Order No; Primary Index: 1
+Column Name: PDDCTO; DD Field Description: PO Detail Order Type; Primary Index: 1
+Column Name: PDLNID; DD Field Description: PO Detail Line Number; Primary Index: 1
+Column Name: PDMCU; DD Field Description: PO Detail Business Unit/Branch Plant/Warehouse; Primary Index: 0
+Column Name: PDAN8; DD Field Description: PO Detail Address Number; Primary Index: 0
+Column Name: PDSHAN; DD Field Description: PO Detail Address Number - Ship To; Primary Index: 0
+Column Name: PDDRQJ; DD Field Description: PO Detail Date - Requested; Primary Index: 0
+Column Name: PDTRDJ; DD Field Description: PO Detail- Order/Transaction Date; Primary Index: 0
+Column Name: PDPDDJ; DD Field Description: PO Detail  Current Promise Delivery Date; Primary Index: 0
+Column Name: PDOPDJ; DD Field Description: PO Detail  Original Promised Delivery Date; Primary Index: 0
+Column Name: PDADDJ; DD Field Description: PO Detail Actual Ship Date; Primary Index: 0
+Column Name: PDCNDJ; DD Field Description: PO Detail Date - Cancel; Primary Index: 0
+Column Name: PDPEFJ; DD Field Description: PO Detail Price Effective Date; Primary Index: 0
+Column Name: PDPPDJ; DD Field Description: PO Detail Date - Promised Shipment; Primary Index: 0
+Column Name: PDDGL; DD Field Description: PO Detail Date - For G/L (and Voucher); Primary Index: 0
+Column Name: PDLITM; DD Field Description: PO Detail Item Number; Primary Index: 0
+Column Name: PDDSC1; DD Field Description: PO Detail Item Description; Primary Index: 0
+Column Name: PDLNTY; DD Field Description: PO Detail Line Type; Primary Index: 0
+Column Name: PDLTTR; DD Field Description: PO Detail Status Code - Last; Primary Index: 0
+Column Name: PDUOM; DD Field Description: PO Detail Unit of Measure as Input; Primary Index: 0
+Column Name: PDUORG; DD Field Description: PO Detail Units - Order Quantity; Primary Index: 0
+Column Name: PDUOPN; DD Field Description: PO Detail Units - Open; Primary Index: 0
+Column Name: PDUREC; DD Field Description: PO Detail Units - Received; Primary Index: 0
+Column Name: PDPRRC; DD Field Description: PO Detail Amount - Unit Cost; Primary Index: 0
+Column Name: PDAEXP; DD Field Description: PO Detail Amount - Extended Price; Primary Index: 0
+Column Name: PDAOPN; DD Field Description: PO Detail Amount - Open; Primary Index: 0
+Column Name: PDAREC; DD Field Description: PO Detail Amount - Received; Primary Index: 0
+Column Name: PDGLC; DD Field Description: PO Detail G/L Offset; Primary Index: 0
+Column Name: PDOMCU; DD Field Description: PO Detail Cost Center; Primary Index: 0
+Column Name: PDOBJ; DD Field Description: PO Detail Object Account; Primary Index: 0
+Column Name: PDSUB; DD Field Description: PO Detail Subsidiary; Primary Index: 0
+Column Name: PDSBLT; DD Field Description: PO Detail Subledger Type; Primary Index: 0
+Column Name: PDSBL; DD Field Description: PO Detail Subledger - G/L; Primary Index: 0
+Column Name: PDARTG; DD Field Description: PO Detail Code - Approval Routing; Primary Index: 0
+Column Name: PDCRCD; DD Field Description: PO Detail Currency Code - From; Primary Index: 0
+
+
+--------------------------------------------------
+
+Heading: Hierarchical Schema Data
+Index: jdeschema-index
+ID: F4301.chunk0
+Score: 0.461006165
+Token Count: 316
+Metadata:
+  description: Purchase Order Header
+  table: F4301
+  text: Schema: crpdta
+Table: F4301
+Description: Purchase Order Header
+Columns:
+Column Name: PHKCOO; DD Item Description: PO Header Order Company (Order Number); Primary Index: 1
+Column Name: PHDOCO; DD Item Description: PO Header Document (Order No, Invoice, etc.); Primary Index: 1
+Column Name: PHDCTO; DD Item Description: PO Header Order Type; Primary Index: 1
+Column Name: PHAN8; DD Item Description: PO Header Vendor Address Number; Primary Index: 0
+Column Name: PHSHAN; DD Item Description: PO Header Address Number - Ship To; Primary Index: 0
+Column Name: PHDRQJ; DD Item Description: PO Header Date - Requested; Primary Index: 0
+Column Name: PHTRDJ; DD Item Description: PO Header Date - Order/Transaction; Primary Index: 0
+Column Name: PHPDDJ; DD Item Description: PO Header Date - Current Promise Date; Primary Index: 0
+Column Name: PHCNDJ; DD Item Description: PO Header Date - Cancel; Primary Index: 0
+Column Name: PHPEFJ; DD Item Description: PO Header Date - Price Effective Date; Primary Index: 0
+Column Name: PHHOLD; DD Item Description: PO Header Hold Orders Code; Primary Index: 0
+
+
+--------------------------------------------------
+
+
+TOTAL TOKENS (All Matches): 2719
